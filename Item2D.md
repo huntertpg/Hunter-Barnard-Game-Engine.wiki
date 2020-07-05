@@ -1,7 +1,7 @@
 ## Breakdown
 Item 2D is the base Item class for the 2D portion of the game engine. This class defines what makes up an Item, that is the Items Position in a Vector2, the Items Texture, and the Items name.
 ## Constructor
-The Item2D Constructor is public Item2D(String name, Texture texture, DebugUtil debug){}
+`The Item2D Constructor is public Item2D(String name, Texture texture, DebugUtil debug){}`
 
 This means the when creating an item you must provide a name, a texture for the Item, as well as the debugger(this will be changed however)
 ## Class Variables
@@ -66,6 +66,7 @@ Or
 `Item2D axe = new ItemAxe("Axe", textureManager.star, debug);`
 
 Along side this it is recommended that the new item be a seprate class from Item2D but instead extends it.
+
 Code:
 ```
 public class [ItemName] extends Item2D {
